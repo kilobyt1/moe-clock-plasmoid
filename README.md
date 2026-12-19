@@ -43,8 +43,6 @@ A retro-style digital clock plasmoid for **KDE Plasma 6** that renders the time 
 ```text
 moe-clock-plasmoid/
 ├── metadata.json
-├── Containerfile
-├── run-preview.sh
 ├── LICENSE
 ├── README.md
 ├── screenshots/
@@ -76,26 +74,6 @@ kpackagetool6 -t Plasma/Applet -u .
 ```
 
 Then right-click your desktop → **Add Widgets…** → **Moe Clock**.
-
----
-
-## Testing Without Installing KDE Plasma
-
-If you are not running KDE Plasma as your desktop environment, you can preview the widget in an isolated **Podman** container using the included `Containerfile` and `run-preview.sh` script:
-
-```bash
-# Desktop mode (default)
-./run-preview.sh planar 640x320
-
-# Panel mode
-./run-preview.sh horizontal 360x64
-```
-
-- The first run builds the `moe-clock-preview` image (Fedora + `plasma-sdk` + `plasma-desktop` containment + `dbus-daemon`).
-- Your host timezone (`/etc/localtime`) is mounted read-only so the clock displays local time.
-- Right-click the widget → **Configure Moe Clock…** to open settings.
-- Hold left-click on the widget in `planar` mode to enter Edit Mode and drag its resize handles.
-- When finished, you can remove the preview image with `podman rmi moe-clock-preview`.
 
 ---
 

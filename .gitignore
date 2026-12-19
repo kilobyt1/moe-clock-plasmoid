@@ -4,3 +4,5 @@
 *~
 __pycache__/
 *.plasmoid
+Containerfile
+run-preview.sh
