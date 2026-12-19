@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <entry name="theme" type="String">
+      <label>Sprite theme name</label>
+      <default>moebooru</default>
+    </entry>
+    <entry name="use24Hour" type="Bool">
+      <label>Use 24-hour time format</label>
+      <default>true</default>
+    </entry>
+    <entry name="showSeconds" type="Bool">
+      <label>Show seconds</label>
+      <default>false</default>
+    </entry>
+    <entry name="showColon" type="Bool">
+      <label>Show colon separator</label>
+      <default>true</default>
+    </entry>
+    <entry name="blinkColon" type="Bool">
+      <label>Blink colon separator every second</label>
+      <default>true</default>
+    </entry>
+    <entry name="spriteSpacing" type="Int">
+      <label>Spacing between sprites in pixels</label>
+      <default>4</default>
+    </entry>
+    <entry name="spriteHeight" type="Int">
+      <label>Preferred sprite height in pixels</label>
+      <default>180</default>
+    </entry>
+    <entry name="pixelated" type="Bool">
+      <label>Disable smoothing for crisp pixel art</label>
+      <default>true</default>
+    </entry>
+    <entry name="showBackground" type="Bool">
+      <label>Show default Plasma widget background</label>
+      <default>false</default>
+    </entry>
+  </group>
+</kcfg>

@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Moe Clock"
+            }
+        ],
+        "Category": "Date and Time",
+        "Description": "Retro clock widget with Moe-Counter booru sprite themes",
+        "Icon": "preferences-system-time",
+        "Id": "org.kde.plasma.moeclock",
+        "License": "MIT",
+        "Name": "Moe Clock",
+        "Version": "1.0.0",
+        "Website": "https://github.com/journey-ad/Moe-Counter"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-MainScript": "ui/main.qml"
+}
