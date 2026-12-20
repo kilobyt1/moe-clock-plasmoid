@@ -1,7 +1,7 @@
 # Moe Clock (KDE Plasma 6 Widget)
 
 ![KDE Plasma 6](https://img.shields.io/badge/KDE_Plasma-6.0%2B-1d99f3?logo=kde&logoColor=white)
-![Themes](https://img.shields.io/badge/themes-60-ff69b4)
+![Downloads](https://img.shields.io/github/downloads/kilobyt1/moe-clock-plasmoid/total)
 ![License](https://img.shields.io/github/license/kilobyt1/moe-clock-plasmoid)
 ![Repo Size](https://img.shields.io/github/repo-size/kilobyt1/moe-clock-plasmoid)
 ![Stars](https://img.shields.io/github/stars/kilobyt1/moe-clock-plasmoid?style=social)
